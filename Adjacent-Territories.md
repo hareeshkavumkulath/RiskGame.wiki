@@ -29,6 +29,6 @@ Changed all the places where it was calling adjacent territories.
 
 Changed all the places where it was calling adjacent territories.
 
-6.com.risk.tests.MapControllerTests
+6. com.risk.tests.MapControllerTests
  
 Added new tests for the addAdjacentTerritories method.
