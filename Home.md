@@ -1,6 +1,6 @@
 Hi There!<br/>
 Welcome to the RiskGame wiki!<br/>
-Here are the List of changes being made to "Build1" through refactoring process:
+Here are the List of changes being made to "Build1" through the refactoring process:
 
 1. [MapMessage Model](https://github.com/hareeshkavumkulath/RiskGame/wiki/MapMessage-Model)
 
