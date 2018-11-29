@@ -1,4 +1,4 @@
 GameController.java
 
-* isAddingCompleted
-* 
+* Removed playerToTerritories(), territoriesToPlayers() and assignOneArmyToEachTerritory() functions and added assignTerritories()
+* isAddingCompleted 
