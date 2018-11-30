@@ -16,6 +16,8 @@ Here are the List of changes being made to the project through the refactoring p
 
 6. [Commented out Functions from MapController Class](https://github.com/hareeshkavumkulath/RiskGame/wiki/Commented-out-Functions-from-MapController-Class)
 
+
+
 "Build 3"
 
 1. [Application Window to JFrame](https://github.com/hareeshkavumkulath/RiskGame/wiki/Application-Window-to-JFrame)
