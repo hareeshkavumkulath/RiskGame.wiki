@@ -19,8 +19,13 @@ Here are the List of changes being made to the project through the refactoring p
 "Build 3"
 
 1. [Application Window to JFrame](https://github.com/hareeshkavumkulath/RiskGame/wiki/Application-Window-to-JFrame)
+
 2. [Made Game object scope global](https://github.com/hareeshkavumkulath/RiskGame/wiki/Made-Game-object-scope-global)
+
 3. [Removed unnecessary functions](https://github.com/hareeshkavumkulath/RiskGame/wiki/Removed-unnecessary-functions)
+
 4. [Made GameInstructions scope global](https://github.com/hareeshkavumkulath/RiskGame/wiki/Made-GameInstructions-scope-global)
+
 5. [Avoid creating multiple game controllers](https://github.com/hareeshkavumkulath/RiskGame/wiki/Avoid-creating-multiple-game-controllers)
+
 6. [Changes in GameController functions as part of Object Globalization](https://github.com/hareeshkavumkulath/RiskGame/wiki/Changes-in-GameController-functions-as-part-of-Object-Globalization)
