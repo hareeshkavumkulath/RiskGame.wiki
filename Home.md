@@ -14,7 +14,7 @@ Here are the List of changes being made to the project through the refactoring p
 
 5. [Adjacent Territories from Territory Model](https://github.com/hareeshkavumkulath/RiskGame/wiki/Adjacent-Territories-from-Territory-Model)
 
-6. [Commented out Functions from MapController Class (https://github.com/hareeshkavumkulath/RiskGame/wiki/Commented-out-Functions-from-MapController-Class)
+6. [Commented out Functions from MapController Class](https://github.com/hareeshkavumkulath/RiskGame/wiki/Commented-out-Functions-from-MapController-Class)
 
 "Build 3"
 
